@@ -32,6 +32,7 @@ All of them were developed as open-source projects, and are available from GitHu
 
 |Screenshot|Description|
 |:-|:-|
+|![BarDot Time](resources/graphics/BarDotTime.png)|[**BarDot Time**](https://github.com/wkusnierczyk/garmin-bardot-time)<br /> Current time in digits made of bars and dots, in a choice of designs. See [its site](https://wkusnierczyk.github.io/garmin-bardot-time/). In the Connect IQ store as [Lite](https://apps.garmin.com/apps/9f9a0395-f8e0-4438-b004-5dbf953db8ad) (five designs and five themes) and [Premium](https://apps.garmin.com/apps/00be6d57-155a-4b91-951f-512f4f413db3) (16 designs, nine themes, and more settings for the stacked time).|
 |![Base Time](resources/graphics/BaseTime.png)|[**Base Time**](https://github.com/wkusnierczyk/garmin-base-time)<br /> Current time as base _n_ numerals, _n_ = 2..16.|
 |![Binary Time](resources/graphics/BinaryTime.png)|[**Binary Time**](https://github.com/wkusnierczyk/garmin-binary-time)<br /> Current time as a grid of squares representing binary digits for hours, minutes, and seconds.|
 |![Braille Time](resources/graphics/BrailleTime.png)|[**Braille Time**](https://github.com/wkusnierczyk/garmin-braille-time)<br /> Current time as Braille digits.|
